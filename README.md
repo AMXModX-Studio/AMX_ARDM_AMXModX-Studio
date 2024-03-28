@@ -1,0 +1,2 @@
+# AMX_ARDM_AMXModX-Studio
+#100001-0
